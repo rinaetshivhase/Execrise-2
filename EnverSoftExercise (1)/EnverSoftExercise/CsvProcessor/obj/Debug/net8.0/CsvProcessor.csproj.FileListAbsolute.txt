@@ -1,0 +1,14 @@
+C:\Users\Lokusa Thwala\Documents\EnverSoftExercise (1)\EnverSoftExercise\CsvProcessor\bin\Debug\net8.0\CsvProcessor.exe
+C:\Users\Lokusa Thwala\Documents\EnverSoftExercise (1)\EnverSoftExercise\CsvProcessor\bin\Debug\net8.0\CsvProcessor.deps.json
+C:\Users\Lokusa Thwala\Documents\EnverSoftExercise (1)\EnverSoftExercise\CsvProcessor\bin\Debug\net8.0\CsvProcessor.runtimeconfig.json
+C:\Users\Lokusa Thwala\Documents\EnverSoftExercise (1)\EnverSoftExercise\CsvProcessor\bin\Debug\net8.0\CsvProcessor.dll
+C:\Users\Lokusa Thwala\Documents\EnverSoftExercise (1)\EnverSoftExercise\CsvProcessor\bin\Debug\net8.0\CsvProcessor.pdb
+C:\Users\Lokusa Thwala\Documents\EnverSoftExercise (1)\EnverSoftExercise\CsvProcessor\obj\Debug\net8.0\CsvProcessor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lokusa Thwala\Documents\EnverSoftExercise (1)\EnverSoftExercise\CsvProcessor\obj\Debug\net8.0\CsvProcessor.AssemblyInfoInputs.cache
+C:\Users\Lokusa Thwala\Documents\EnverSoftExercise (1)\EnverSoftExercise\CsvProcessor\obj\Debug\net8.0\CsvProcessor.AssemblyInfo.cs
+C:\Users\Lokusa Thwala\Documents\EnverSoftExercise (1)\EnverSoftExercise\CsvProcessor\obj\Debug\net8.0\CsvProcessor.csproj.CoreCompileInputs.cache
+C:\Users\Lokusa Thwala\Documents\EnverSoftExercise (1)\EnverSoftExercise\CsvProcessor\obj\Debug\net8.0\CsvProcessor.dll
+C:\Users\Lokusa Thwala\Documents\EnverSoftExercise (1)\EnverSoftExercise\CsvProcessor\obj\Debug\net8.0\refint\CsvProcessor.dll
+C:\Users\Lokusa Thwala\Documents\EnverSoftExercise (1)\EnverSoftExercise\CsvProcessor\obj\Debug\net8.0\CsvProcessor.pdb
+C:\Users\Lokusa Thwala\Documents\EnverSoftExercise (1)\EnverSoftExercise\CsvProcessor\obj\Debug\net8.0\CsvProcessor.genruntimeconfig.cache
+C:\Users\Lokusa Thwala\Documents\EnverSoftExercise (1)\EnverSoftExercise\CsvProcessor\obj\Debug\net8.0\ref\CsvProcessor.dll

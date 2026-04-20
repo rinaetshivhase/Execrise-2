@@ -1,0 +1,183 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|CsvProcessor.Tests\\CsvProcessor.Tests.csproj|c:\\users\\rinae\\music\\enversoftexercise (2)\\enversoftexercise (1)\\enversoftexercise\\csvprocessor.tests\\namefrequencyservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|CsvProcessor.Tests\\CsvProcessor.Tests.csproj|solutionrelative:csvprocessor.tests\\namefrequencyservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|CsvProcessor.Tests\\CsvProcessor.Tests.csproj|c:\\users\\rinae\\music\\enversoftexercise (2)\\enversoftexercise (1)\\enversoftexercise\\csvprocessor.tests\\integrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|CsvProcessor.Tests\\CsvProcessor.Tests.csproj|solutionrelative:csvprocessor.tests\\integrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|CsvProcessor.Tests\\CsvProcessor.Tests.csproj|c:\\users\\rinae\\music\\enversoftexercise (2)\\enversoftexercise (1)\\enversoftexercise\\csvprocessor.tests\\addresssorterservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|CsvProcessor.Tests\\CsvProcessor.Tests.csproj|solutionrelative:csvprocessor.tests\\addresssorterservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CsvProcessor\\CsvProcessor.csproj|c:\\users\\rinae\\music\\enversoftexercise (2)\\enversoftexercise (1)\\enversoftexercise\\csvprocessor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CsvProcessor\\CsvProcessor.csproj|solutionrelative:csvprocessor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CsvProcessor\\CsvProcessor.csproj|c:\\users\\rinae\\music\\enversoftexercise (2)\\enversoftexercise (1)\\enversoftexercise\\csvprocessor\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CsvProcessor\\CsvProcessor.csproj|solutionrelative:csvprocessor\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|CsvProcessor.Tests\\CsvProcessor.Tests.csproj|c:\\users\\rinae\\music\\enversoftexercise (2)\\enversoftexercise (1)\\enversoftexercise\\csvprocessor.tests\\csvparserservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|CsvProcessor.Tests\\CsvProcessor.Tests.csproj|solutionrelative:csvprocessor.tests\\csvparserservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CsvProcessor\\CsvProcessor.csproj|c:\\users\\rinae\\music\\enversoftexercise (2)\\enversoftexercise (1)\\enversoftexercise\\csvprocessor\\services\\reportwriterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CsvProcessor\\CsvProcessor.csproj|solutionrelative:csvprocessor\\services\\reportwriterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CsvProcessor\\CsvProcessor.csproj|c:\\users\\rinae\\music\\enversoftexercise (2)\\enversoftexercise (1)\\enversoftexercise\\csvprocessor\\services\\namefrequencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CsvProcessor\\CsvProcessor.csproj|solutionrelative:csvprocessor\\services\\namefrequencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CsvProcessor\\CsvProcessor.csproj|c:\\users\\rinae\\music\\enversoftexercise (2)\\enversoftexercise (1)\\enversoftexercise\\csvprocessor\\services\\csvparserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CsvProcessor\\CsvProcessor.csproj|solutionrelative:csvprocessor\\services\\csvparserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IntegrationTests.cs",
+              "DocumentMoniker": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\CsvProcessor.Tests\\IntegrationTests.cs",
+              "RelativeDocumentMoniker": "CsvProcessor.Tests\\IntegrationTests.cs",
+              "ToolTip": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\CsvProcessor.Tests\\IntegrationTests.cs",
+              "RelativeToolTip": "CsvProcessor.Tests\\IntegrationTests.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T17:39:38.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddressSorterServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\CsvProcessor.Tests\\AddressSorterServiceTests.cs",
+              "RelativeDocumentMoniker": "CsvProcessor.Tests\\AddressSorterServiceTests.cs",
+              "ToolTip": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\CsvProcessor.Tests\\AddressSorterServiceTests.cs",
+              "RelativeToolTip": "CsvProcessor.Tests\\AddressSorterServiceTests.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T17:38:17.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\CsvProcessor\\Program.cs",
+              "RelativeDocumentMoniker": "CsvProcessor\\Program.cs",
+              "ToolTip": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\CsvProcessor\\Program.cs",
+              "RelativeToolTip": "CsvProcessor\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T17:37:59.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\CsvProcessor\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "CsvProcessor\\Models\\Person.cs",
+              "ToolTip": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\CsvProcessor\\Models\\Person.cs",
+              "RelativeToolTip": "CsvProcessor\\Models\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T08:13:41.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NameFrequencyServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\CsvProcessor.Tests\\NameFrequencyServiceTests.cs",
+              "RelativeDocumentMoniker": "CsvProcessor.Tests\\NameFrequencyServiceTests.cs",
+              "ToolTip": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\CsvProcessor.Tests\\NameFrequencyServiceTests.cs",
+              "RelativeToolTip": "CsvProcessor.Tests\\NameFrequencyServiceTests.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAAAHMAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T17:39:51.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CsvParserServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\CsvProcessor.Tests\\CsvParserServiceTests.cs",
+              "RelativeDocumentMoniker": "CsvProcessor.Tests\\CsvParserServiceTests.cs",
+              "ToolTip": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\CsvProcessor.Tests\\CsvParserServiceTests.cs",
+              "RelativeToolTip": "CsvProcessor.Tests\\CsvParserServiceTests.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAIAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T17:39:11.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReportWriterService.cs",
+              "DocumentMoniker": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\CsvProcessor\\Services\\ReportWriterService.cs",
+              "RelativeDocumentMoniker": "CsvProcessor\\Services\\ReportWriterService.cs",
+              "ToolTip": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\CsvProcessor\\Services\\ReportWriterService.cs",
+              "RelativeToolTip": "CsvProcessor\\Services\\ReportWriterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T08:16:15.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NameFrequencyService.cs",
+              "DocumentMoniker": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\CsvProcessor\\Services\\NameFrequencyService.cs",
+              "RelativeDocumentMoniker": "CsvProcessor\\Services\\NameFrequencyService.cs",
+              "ToolTip": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\CsvProcessor\\Services\\NameFrequencyService.cs",
+              "RelativeToolTip": "CsvProcessor\\Services\\NameFrequencyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T08:16:02.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CsvParserService.cs",
+              "DocumentMoniker": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\CsvProcessor\\Services\\CsvParserService.cs",
+              "RelativeDocumentMoniker": "CsvProcessor\\Services\\CsvParserService.cs",
+              "ToolTip": "C:\\Users\\rinae\\Music\\EnverSoftExercise (2)\\EnverSoftExercise (1)\\EnverSoftExercise\\CsvProcessor\\Services\\CsvParserService.cs",
+              "RelativeToolTip": "CsvProcessor\\Services\\CsvParserService.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAgwAgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T08:15:06.998Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

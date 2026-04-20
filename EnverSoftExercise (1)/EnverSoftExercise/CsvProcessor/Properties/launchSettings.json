@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "CsvProcessor": {
+      "commandName": "Project",
+      "commandLineArgs": "\"C:\\Users\\Lokusa Thwala\\Documents\\EnverSoftExercise (1)\\EnverSoftExercise\\Data.csv\""
+    }
+  }
+}
